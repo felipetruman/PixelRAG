@@ -8,11 +8,11 @@ requires-python = ">=3.12,<3.13"
 # run as remote HTTP serves (no local torch/vllm needed -- the model serves are separate).
 # The paper repo itself is pinned in REPRODUCE.md (yichuan-w/Vis-RAG @ e591fd0).
 dependencies = [
-    "aiohttp==3.13.5",
+    "aiohttp==3.14.1",
     "datasets==4.8.5",
     "openai==2.38.0",
     "tqdm==4.67.3",
-    "pillow==12.2.0",
+    "pillow==12.3.0",
     "requests==2.34.2",
     "numpy==2.4.6",
     "selenium==4.44.0",
